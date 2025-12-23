@@ -1,0 +1,85 @@
+{
+  "info": {
+    "name": "Solicitudes API",
+    "_postman_id": "11111111-2222-3333-4444-555555555555",
+    "description": "Colección para probar la API de solicitudes",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Crear solicitud",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"Incidencia en plataforma\",\n  \"descripcion\": \"Error al intentar autenticar el usuario.\",\n  \"categoria\": \"Soporte\",\n  \"estado\": \"Nuevo\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/solicitudes",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "solicitudes"]
+        }
+      }
+    },
+    {
+      "name": "Obtener solicitud por id",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/solicitudes/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "solicitudes", "1"]
+        }
+      }
+    },
+    {
+      "name": "Actualizar solicitud",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"Incidencia en plataforma (actualizada)\",\n  \"descripcion\": \"Descripción actualizada.\",\n  \"categoria\": \"Soporte\",\n  \"estado\": \"En_Proceso\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/solicitudes/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "solicitudes", "1"]
+        }
+      }
+    },
+    {
+      "name": "Listar solicitudes con filtros",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/solicitudes?estado=Nuevo&categoria=Soporte&page=0&size=10",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "solicitudes"],
+          "query": [
+            { "key": "estado", "value": "Nuevo" },
+            { "key": "categoria", "value": "Soporte" },
+            { "key": "page", "value": "0" },
+            { "key": "size", "value": "10" }
+          ]
+        }
+      }
+    }
+  ]
+}

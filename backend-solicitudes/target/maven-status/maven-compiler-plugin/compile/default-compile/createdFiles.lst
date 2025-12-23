@@ -1,0 +1,13 @@
+com\empresa\solicitudes\exception\SolicitudException.class
+com\empresa\solicitudes\dto\SolicitudRequestDTO.class
+com\empresa\solicitudes\controller\SolicitudController.class
+com\empresa\solicitudes\service\SolicitudService.class
+com\empresa\solicitudes\exception\ErrorResponse.class
+com\empresa\solicitudes\entity\Solicitud.class
+com\empresa\solicitudes\SolicitudesApplication.class
+com\empresa\solicitudes\config\OpenApiConfig.class
+com\empresa\solicitudes\exception\SolicitudNotFoundException.class
+com\empresa\solicitudes\config\BatchConfig.class
+com\empresa\solicitudes\dto\SolicitudResponseDTO.class
+com\empresa\solicitudes\exception\GlobalExceptionHandler.class
+com\empresa\solicitudes\repository\SolicitudRepository.class

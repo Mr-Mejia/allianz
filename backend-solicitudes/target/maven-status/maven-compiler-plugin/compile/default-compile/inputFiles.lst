@@ -1,0 +1,13 @@
+D:\Documentos\k\Desarrollo\Prueba Práctica Full Stack Allianz\backend-solicitudes\src\main\java\com\empresa\solicitudes\service\SolicitudService.java
+D:\Documentos\k\Desarrollo\Prueba Práctica Full Stack Allianz\backend-solicitudes\src\main\java\com\empresa\solicitudes\controller\SolicitudController.java
+D:\Documentos\k\Desarrollo\Prueba Práctica Full Stack Allianz\backend-solicitudes\src\main\java\com\empresa\solicitudes\config\BatchConfig.java
+D:\Documentos\k\Desarrollo\Prueba Práctica Full Stack Allianz\backend-solicitudes\src\main\java\com\empresa\solicitudes\exception\GlobalExceptionHandler.java
+D:\Documentos\k\Desarrollo\Prueba Práctica Full Stack Allianz\backend-solicitudes\src\main\java\com\empresa\solicitudes\repository\SolicitudRepository.java
+D:\Documentos\k\Desarrollo\Prueba Práctica Full Stack Allianz\backend-solicitudes\src\main\java\com\empresa\solicitudes\exception\ErrorResponse.java
+D:\Documentos\k\Desarrollo\Prueba Práctica Full Stack Allianz\backend-solicitudes\src\main\java\com\empresa\solicitudes\dto\SolicitudRequestDTO.java
+D:\Documentos\k\Desarrollo\Prueba Práctica Full Stack Allianz\backend-solicitudes\src\main\java\com\empresa\solicitudes\entity\Solicitud.java
+D:\Documentos\k\Desarrollo\Prueba Práctica Full Stack Allianz\backend-solicitudes\src\main\java\com\empresa\solicitudes\SolicitudesApplication.java
+D:\Documentos\k\Desarrollo\Prueba Práctica Full Stack Allianz\backend-solicitudes\src\main\java\com\empresa\solicitudes\exception\SolicitudException.java
+D:\Documentos\k\Desarrollo\Prueba Práctica Full Stack Allianz\backend-solicitudes\src\main\java\com\empresa\solicitudes\config\OpenApiConfig.java
+D:\Documentos\k\Desarrollo\Prueba Práctica Full Stack Allianz\backend-solicitudes\src\main\java\com\empresa\solicitudes\dto\SolicitudResponseDTO.java
+D:\Documentos\k\Desarrollo\Prueba Práctica Full Stack Allianz\backend-solicitudes\src\main\java\com\empresa\solicitudes\exception\SolicitudNotFoundException.java
